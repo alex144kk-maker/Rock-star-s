@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  background-color:#0b0b0b;
+  color: white ;
+  font-family: sans-serif;
+  font-size: 28px;
+}
+
+.navbar{
+  display: flex ;
+  align-items: center ;
+  justify-content:space-between;
+  padding:15px 20px ;
+  background-color:#000000 ;
+  font-size: 28px;
+}
+
+.logo{
+  background-color: #FCAF17;
+  color: #000;
+  text-decoration: none;
+padding: 5px 10px ;
+  font-size: 32px;
+  border-radius:5px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin: 0 6px;
+    font-size: 28px;
+}
+
+.btn-launcher {
+    background-color: #FCAF17;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 15px;
+    font-size: 22px;
+}
+.btn-launcher:active{
+  background-color: #EA9C00;
+transform: scale(0.75);
+}
+
+.hero img{
+  width: 100%;
+    height: auto;
+    display: block;
+}
+
+.features-games{
+  padding: 20px 28px;
+}
+
+.features-games img{
+  width: 99%;
+  height: 100%;
+ display: block;
+ margin: 18px 0;
+ border-radius:10px ;
+}
+
+.btn-center{
+  text-align: center;
+  margin-top: 15px;
+}
+.btn-center:active{
+  background-color: #e09600;
+transform: scale(0.75);
+}
+
+.btn-all-games{
+  background-color: #FCAF17;
+color: black;
+text-decoration: none;
+font-weight: bold;
+padding: 12px 24px;
+border-radius: 15px;
+font-size: 22px;
+display:inline-block;
+}
+.btn-all-games:active{
+  background-color: #e09600;
+transform: scale(0.75);
+}
+
+.news-section img{
+  width: 99%;
+height: auto;
+display: block;
+margin: 18px 0;
+border-radius:10px;
+}
+
+.c-section img{
+  width: 99%;
+height: auto;
+display: block;
+margin: 18px 0;
+border-radius:10px;
+}
+
+.c-box {
+    position: relative;
+}
+
+.btn-download-overlay {
+  position: absolute;
+  left: 7.1%;
+  bottom: 15.7%;
+  color: black;
+  background-color: #FCAF17;
+  text-decoration: none ;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 16.8px 71px;
+  border-radius: 7px;
+  font-size: 18px;
+}
+.btn-download-overlay:active{
+  background-color: #e09600;
+  transform: scale(0.75);
+}
+ 
+ footer{
+   display: flex;
+align-items: center;
+justify-content:space-between;
+padding:25px;
+margin-top:30px;
+background-color:#000000;
+ }
+ footer a{
+   translate: none;
+   color:#888;
+   text-decoration: none;
+   margin-right: 15px;
+   font-size: 28px;
+ }
+
+ .logoo{
+   color:white;
+   font-size: 28px;
+   padding: 5px 10px ;
+ }
